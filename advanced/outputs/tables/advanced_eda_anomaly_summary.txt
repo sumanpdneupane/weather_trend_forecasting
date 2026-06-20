@@ -1,0 +1,23 @@
+
+Advanced EDA - Anomaly Detection Summary
+
+Objective:
+The objective of this advanced analysis was to detect unusual weather records using anomaly detection techniques.
+
+Method Used:
+Isolation Forest was applied to selected weather features including temperature, precipitation, humidity, wind speed, pressure, cloud cover, and UV index.
+
+Total Records:
+148125
+
+Total Anomalies Detected:
+4444
+
+Anomaly Percentage:
+3.00%
+
+Key Features Used:
+temperature_celsius, precip_mm, humidity, wind_kph, pressure_mb, cloud, uv_index
+
+Interpretation:
+The detected anomalies represent unusual combinations of weather conditions, such as extreme temperatures, unusually high precipitation, abnormal wind speed, or unusual atmospheric pressure patterns. These records were analyzed separately instead of being removed because they may represent meaningful extreme weather events.

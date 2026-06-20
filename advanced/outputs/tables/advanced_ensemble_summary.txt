@@ -1,0 +1,32 @@
+
+Advanced Ensemble Forecasting Summary
+
+Objective:
+The objective of this section was to create ensemble forecasting models to improve daily average temperature prediction accuracy.
+
+Approach:
+The dataset was split chronologically into training, validation, and testing sets. Multiple forecasting models were first evaluated on a validation set. The top three models based on validation RMSE were selected for ensemble modeling.
+
+Top Models Selected:
+Linear Regression, Ridge Regression, Gradient Boosting Regressor
+
+Ensemble Methods Created:
+1. Simple Average Ensemble
+2. Validation Weighted Ensemble
+
+Weighting Strategy:
+The weighted ensemble assigned higher weights to models with lower validation RMSE. This avoids using the test set for weight selection and keeps the ensemble evaluation more reliable.
+
+Evaluation Metrics:
+MAE, RMSE, and R2 Score were used to evaluate model performance.
+
+Best Final Model:
+Simple Average Ensemble
+
+Best Final Performance:
+MAE: 0.3714
+RMSE: 0.9839
+R2 Score: 0.8825
+
+Interpretation:
+The ensemble models combine predictions from multiple forecasting algorithms. This can improve robustness by reducing dependence on a single model and balancing the strengths of different forecasting approaches.

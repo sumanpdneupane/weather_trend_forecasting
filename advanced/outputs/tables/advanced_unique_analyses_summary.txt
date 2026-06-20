@@ -1,0 +1,43 @@
+
+Advanced Unique Analyses Summary
+
+Climate Analysis:
+Monthly climate trends, climate-zone level patterns, and geographical-region level weather patterns were analyzed using temperature, precipitation, humidity, and wind speed.
+
+Climate Zones Used:
+Tropical, Subtropical, Temperate
+
+Environmental Impact Analysis:
+Air quality indicators were analyzed against weather parameters. Negative air quality pollutant values were treated as invalid and excluded from correlation analysis.
+
+Strongest Weather-Air Quality Relationship:
+Weather Feature: humidity
+Air Quality Feature: air_quality_Ozone
+Correlation: -0.4020
+
+Feature Importance:
+Three feature importance techniques were applied:
+1. Random Forest feature importance
+2. Gradient Boosting feature importance
+3. Permutation feature importance
+
+Top Feature by Random Forest:
+temp_rolling_mean_3
+
+Top Feature by Gradient Boosting:
+temp_rolling_mean_3
+
+Top Feature by Permutation Importance:
+temp_lag_1
+
+Spatial and Geographical Analysis:
+Latitude and longitude were used to visualize spatial patterns in temperature and precipitation. Country-level summaries were also created to compare geographical weather differences.
+
+Top Hottest Country:
+Saudi Arabien
+
+Top Rainiest Country:
+Letonia
+
+Conclusion:
+The unique analyses show that weather patterns vary strongly across climate zones, regions, countries, and geographical locations. Air quality also shows measurable relationships with selected weather parameters, while lag and rolling temperature features remain important for forecasting daily average temperature.

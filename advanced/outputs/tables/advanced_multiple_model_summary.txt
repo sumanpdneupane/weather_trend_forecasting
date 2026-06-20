@@ -1,0 +1,28 @@
+
+Advanced Forecasting with Multiple Models Summary
+
+Objective:
+The objective of this section was to build and compare multiple forecasting models for predicting daily average temperature.
+
+Target Variable:
+avg_temperature_celsius
+
+Features Used:
+year, month, day, day_of_week, day_of_year, temp_lag_1, temp_lag_3, temp_lag_7, temp_rolling_mean_3, temp_rolling_mean_7
+
+Models Evaluated:
+Random Forest Regressor, Extra Trees Regressor, XGBoost Regressor, Gradient Boosting Regressor, LightGBM Regressor, Ridge Regression, Linear Regression
+
+Evaluation Metrics:
+MAE, RMSE, and R2 Score were used to evaluate model performance.
+
+Best Model:
+Random Forest Regressor
+
+Best Model Performance:
+MAE: 0.4182
+RMSE: 0.9920
+R2 Score: 0.8805
+
+Interpretation:
+The models were compared using a time-based train-test split to preserve the chronological order of the weather data. The best model was selected based on the lowest RMSE, while also considering MAE and R2 Score.
